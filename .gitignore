@@ -16,3 +16,4 @@ Thumbs.db
 # Generated measurement logs
 measurement_*.csv
 pomiar_*.csv
+!03-daq-acquisition-and-generator/sample_recordings/*.csv
