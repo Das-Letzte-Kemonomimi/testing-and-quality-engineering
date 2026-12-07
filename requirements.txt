@@ -1,0 +1,11 @@
+# Core data analysis & visualization
+pandas>=2.2.0
+numpy>=1.24.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Machine learning / regression (Module 2)
+scikit-learn>=1.4.0
+
+# NI myDAQ hardware interface (Module 3 - requires NI-DAQmx driver)
+nidaqmx>=0.6.5
